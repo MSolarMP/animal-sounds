@@ -1,0 +1,5 @@
+fastapi>=0.168,<1
+httpx
+numpy
+onnxruntime
+soundfile

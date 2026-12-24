@@ -1,0 +1,6 @@
+.venv
+clips
+tests
+**/__pycache__
+.pytest_cache
+birdnet_files/*.onnx

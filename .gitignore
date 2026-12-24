@@ -41,3 +41,15 @@ example
 # generated native folders
 /ios
 /android
+
+# server
+server/.venv/
+server/clips/
+__pycache__/
+.pytest_cache/
+server/birdnet_files/*.onnx
+server/birdnet_files/*.part
+.vercel
+
+.vercel
+.env*
